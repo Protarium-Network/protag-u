@@ -13,6 +13,8 @@ It needs a Wii U with [Aroma](https://aroma.foryour.cafe/).
 
 Keep your key to yourself: anyone who has it can add games to your tag.
 
+Wii and GameCube games on the Wii U Menu are counted too, also injects made with UWUVCI or TeconMoon's injector. For a disc or USB loader in Wii mode, use the Wii files from your account page.
+
 System apps and demos are not counted. A few games have no cover in GameTDB, so they do not show on the tag.
 
 ## Build
